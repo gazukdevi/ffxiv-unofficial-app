@@ -1,11 +1,12 @@
 [
     {
+        "DownloadCount":  0,
         "Author":  "Personal companion project",
         "Name":  "XIV Companion Bridge",
         "InternalName":  "XIVCompanionBridge",
-        "AssemblyVersion":  "1.4.7.0",
-        "Description":  "Local ESP32 or Android companion live character data, profile snapshots and portraits. Optional ESP32-only saved gearset switching; Android inventory and catalog snapshots with optional single game actions.",
-        "Punchline":  "Send character stats to your own local companion display.",
+        "AssemblyVersion":  "1.4.8.0",
+        "Description":  "Phone companion for live character data, profile snapshots, portraits, inventory and full collection journals. Optional manually confirmed job changes and mount/minion summoning on trusted private Wi-Fi.",
+        "Punchline":  "Connect your phone to your own FFXIV character.",
         "DalamudApiLevel":  15,
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -14,14 +15,13 @@
                      "companion"
                  ],
         "RepoUrl":  "https://github.com/gazukdevi/ffxiv-unofficial-app",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.7.0/latest.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.7.0/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.7.0/latest.zip",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.8.0/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.8.0/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.8.0/latest.zip",
         "TestingAssemblyVersion":  null,
         "IsTestingExclusive":  false,
         "IsHide":  false,
-        "Changelog":  "first public test files",
-        "LastUpdate":  "1798304080",
-        "DownloadCount":  0
+        "Changelog":  "Phone-only setup; prioritized automatic collection sync with independent category recovery and saved gearset controls.",
+        "LastUpdate":  "1798310283"
     }
 ]
