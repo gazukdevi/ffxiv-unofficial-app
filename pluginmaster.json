@@ -1,0 +1,27 @@
+[
+    {
+        "Author":  "Personal companion project",
+        "Name":  "XIV Companion Bridge",
+        "InternalName":  "XIVCompanionBridge",
+        "AssemblyVersion":  "1.4.7.0",
+        "Description":  "Local ESP32 or Android companion live character data, profile snapshots and portraits. Optional ESP32-only saved gearset switching; Android inventory and catalog snapshots with optional single game actions.",
+        "Punchline":  "Send character stats to your own local companion display.",
+        "DalamudApiLevel":  15,
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "utility",
+                     "personal",
+                     "companion"
+                 ],
+        "RepoUrl":  "https://github.com/gazukdevi/ffxiv-unofficial-app",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.7.0/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.7.0/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.7.0/latest.zip",
+        "TestingAssemblyVersion":  null,
+        "IsTestingExclusive":  false,
+        "IsHide":  false,
+        "Changelog":  "first public test files",
+        "LastUpdate":  "1798304080",
+        "DownloadCount":  0
+    }
+]
