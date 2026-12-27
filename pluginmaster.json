@@ -4,7 +4,7 @@
         "Author":  "Personal companion project",
         "Name":  "XIV Companion Bridge",
         "InternalName":  "XIVCompanionBridge",
-        "AssemblyVersion":  "1.4.11.0",
+        "AssemblyVersion":  "1.4.12.0",
         "Description":  "Phone companion for live character data, live party roster, profile snapshots, portraits, inventory and full collection journals. Optional manually confirmed job changes and mount/minion summoning on trusted private Wi-Fi.",
         "Punchline":  "Connect your phone to your own FFXIV character.",
         "DalamudApiLevel":  15,
@@ -15,13 +15,13 @@
                      "companion"
                  ],
         "RepoUrl":  "https://github.com/gazukdevi/ffxiv-unofficial-app",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.11.0/latest.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.11.0/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.11.0/latest.zip",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.12.0/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.12.0/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.12.0/latest.zip",
         "TestingAssemblyVersion":  null,
         "IsTestingExclusive":  false,
         "IsHide":  false,
-        "Changelog":  "Live read-only party roster on compatible Android phones; party data remains session-only and direct Wi-Fi. Notification-only background mode pauses detailed sync and game controls while retaining the existing live alert stream.",
-        "LastUpdate":  "1798398878"
+        "Changelog":  "Clock-skew-safe phone action exchange, session/challenge checks, monotonic expiry and priority control traffic over queued bulk sync. Retains manual confirmations, native game restrictions and legacy fallback.",
+        "LastUpdate":  "1798406152"
     }
 ]
