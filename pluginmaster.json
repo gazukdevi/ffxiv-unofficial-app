@@ -4,7 +4,7 @@
         "Author":  "Personal companion project",
         "Name":  "XIV Companion Bridge",
         "InternalName":  "XIVCompanionBridge",
-        "AssemblyVersion":  "1.4.9.0",
+        "AssemblyVersion":  "1.4.10.0",
         "Description":  "Phone companion for live character data, profile snapshots, portraits, inventory and full collection journals. Optional manually confirmed job changes and mount/minion summoning on trusted private Wi-Fi.",
         "Punchline":  "Connect your phone to your own FFXIV character.",
         "DalamudApiLevel":  15,
@@ -15,13 +15,13 @@
                      "companion"
                  ],
         "RepoUrl":  "https://github.com/gazukdevi/ffxiv-unofficial-app",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.9.0/latest.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.9.0/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.9.0/latest.zip",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.10.0/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.10.0/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/gazukdevi/ffxiv-unofficial-app/main/plugins/XIVCompanionBridge/1.4.10.0/latest.zip",
         "TestingAssemblyVersion":  null,
         "IsTestingExclusive":  false,
         "IsHide":  false,
-        "Changelog":  "Real Triple Triad card artwork and game-data acquisition hints for cards, vistas, Blue Mage spells and Beastmaster beasts; existing sync and controls retained.",
-        "LastUpdate":  "1798311440"
+        "Changelog":  "Mounted mount can be safely dismounted with an explicit request; sharper card and collection art, inventory item icons, clearer portrait setup.",
+        "LastUpdate":  "1798387883"
     }
 ]
