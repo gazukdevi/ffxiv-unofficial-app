@@ -1,0 +1,11 @@
+{
+    "schema":  1,
+    "package":  "uk.co.xivcompanion.login.stable",
+    "versionCode":  21,
+    "versionName":  "1.13.6",
+    "path":  "apk/21/FFXIV_Login_Companion.apk",
+    "size":  2750686,
+    "sha256":  "c82b93d8446b45f9c412a33010b2928b7a7d3a8250bd14bc95cc6d800bdee08d",
+    "signerSha256":  "fb0bd4dc150b7caa91afbaac6f41c50c3f77060b3ad9b80c2d558b34990dcecc",
+    "notes":  "new update options"
+}
