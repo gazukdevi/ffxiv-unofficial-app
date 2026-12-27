@@ -1,11 +1,11 @@
 {
     "schema":  1,
     "package":  "uk.co.xivcompanion.login.stable",
-    "versionCode":  27,
-    "versionName":  "14.1.4",
-    "path":  "apk/27/FFXIV_Login_Companion.apk",
-    "size":  2898445,
-    "sha256":  "547e800f962d90aaa85aeae6b6909430054f9a430600804d650c997b3fb186b9",
+    "versionCode":  28,
+    "versionName":  "14.1.5",
+    "path":  "apk/28/FFXIV_Login_Companion.apk",
+    "size":  2902541,
+    "sha256":  "2eecb9dd0c54caf80de6b53d356ade152e5f71e27a567a00faff8de79b284e9e",
     "signerSha256":  "fb0bd4dc150b7caa91afbaac6f41c50c3f77060b3ad9b80c2d558b34990dcecc",
-    "notes":  "FIX FOR MOUNTS"
+    "notes":  "updet to menu\u0027s"
 }
