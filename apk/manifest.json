@@ -1,11 +1,11 @@
 {
     "schema":  1,
     "package":  "uk.co.xivcompanion.login.stable",
-    "versionCode":  23,
-    "versionName":  "1.13.8",
-    "path":  "apk/23/FFXIV_Login_Companion.apk",
-    "size":  2771244,
-    "sha256":  "5eb08fa4dfe5d3b495d4fc243397a9afc1924a60902c0c9da9a689d324e2300f",
+    "versionCode":  25,
+    "versionName":  "14.1.2",
+    "path":  "apk/25/FFXIV_Login_Companion.apk",
+    "size":  2886083,
+    "sha256":  "05a7f60078f9ef337d915baa23d5514250f519c55f019750557fb17fb67a7035",
     "signerSha256":  "fb0bd4dc150b7caa91afbaac6f41c50c3f77060b3ad9b80c2d558b34990dcecc",
-    "notes":  "new party list"
+    "notes":  "new languaes in setup"
 }
