@@ -1,11 +1,11 @@
 {
     "schema":  1,
     "package":  "uk.co.xivcompanion.login.stable",
-    "versionCode":  30,
-    "versionName":  "14.1.7",
-    "path":  "apk/30/FFXIV_Login_Companion.apk",
-    "size":  3472056,
-    "sha256":  "7bff900f6598ee60e392cf628edd8f35da296771d09d6bbd807973e04e3dfad9",
+    "versionCode":  31,
+    "versionName":  "14.1.8",
+    "path":  "apk/31/FFXIV_Login_Companion.apk",
+    "size":  3476152,
+    "sha256":  "d2dfed00e8567f5d37340603b12f5d553884d80a8316b41af06d87a43806550b",
     "signerSha256":  "fb0bd4dc150b7caa91afbaac6f41c50c3f77060b3ad9b80c2d558b34990dcecc",
-    "notes":  "QR scanner added to add otp with ease"
+    "notes":  "new set up authenticater location"
 }
