@@ -1,11 +1,11 @@
 {
     "schema":  1,
     "package":  "uk.co.xivcompanion.login.stable",
-    "versionCode":  31,
-    "versionName":  "14.1.8",
-    "path":  "apk/31/FFXIV_Login_Companion.apk",
-    "size":  3476152,
-    "sha256":  "d2dfed00e8567f5d37340603b12f5d553884d80a8316b41af06d87a43806550b",
+    "versionCode":  32,
+    "versionName":  "14.1.9",
+    "path":  "apk/32/FFXIV_Login_Companion.apk",
+    "size":  3496710,
+    "sha256":  "8f01599b16b4acc2e833ea7c377f99e0df93efc9a52c3c6fbe3ab41e56a4afb3",
     "signerSha256":  "fb0bd4dc150b7caa91afbaac6f41c50c3f77060b3ad9b80c2d558b34990dcecc",
-    "notes":  "new set up authenticater location"
+    "notes":  "added item and beast look up "
 }
